@@ -1,0 +1,16 @@
+[project]
+name = "testproject"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "celery>=5.7.0",
+    "django>=6.1.4",
+    "djangorestframework>=3.18.3",
+    "djangorestframework-simplejwt>=5.5.1",
+    "flower>=2.2.0",
+    "packaging>=25.0",
+    "pillow>=13.0.0",
+    "redis>=8.2.1",
+]
